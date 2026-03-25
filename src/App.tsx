@@ -548,24 +548,24 @@ const Contact = () => {
           </p>
           
           <div className="space-y-8">
-            <div className="flex items-center gap-6 group cursor-pointer">
+            <a href="mailto:kumarbarnwalanish@gmail.com" className="flex items-center gap-6 group hover:no-underline">
               <div className="w-14 h-14 rounded-full bg-zinc-900 flex items-center justify-center group-hover:bg-orange-600 transition-colors">
                 <Mail size={24} />
               </div>
               <div>
                 <p className="text-xs font-bold text-zinc-500 uppercase tracking-widest mb-1">Email Me</p>
-                <p className="text-xl font-medium">anish.barnawal@email.com</p>
+                <p className="text-xl font-medium hover:underline">kumarbarnwalanish@gmail.com</p>
               </div>
-            </div>
-            <div className="flex items-center gap-6 group cursor-pointer">
+            </a>
+            <a href="tel:+917257816311" className="flex items-center gap-6 group hover:no-underline">
               <div className="w-14 h-14 rounded-full bg-zinc-900 flex items-center justify-center group-hover:bg-green-600 transition-colors">
                 <MessageCircle size={24} />
               </div>
               <div>
                 <p className="text-xs font-bold text-zinc-500 uppercase tracking-widest mb-1">WhatsApp</p>
-                <p className="text-xl font-medium">+91 98765 43210</p>
+                <p className="text-xl font-medium hover:underline">+91 7257816311</p>
               </div>
-            </div>
+            </a>
           </div>
         </div>
 
